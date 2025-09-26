@@ -66,6 +66,5 @@ class HomeViewModel @Inject constructor(
                 isLoadingData = false,
             )
         }
-
     }
 }

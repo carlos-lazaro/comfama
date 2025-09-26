@@ -76,6 +76,7 @@ dependencies {
     implementation(libs.kotlinx.kotlinx.coroutines.android)
     implementation(libs.kotlinx.kotlinx.coroutines.core)
     implementation(libs.kotlinx.serialization.json)
+    implementation(libs.play.services.location)
     implementation(libs.room.ktx)
     implementation(libs.room.runtime)
     implementation(libs.squareup.okhttp3.logging.interceptor)
